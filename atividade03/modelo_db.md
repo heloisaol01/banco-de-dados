@@ -9,7 +9,7 @@
 ---
 
 ## 2. Diagrama Relacional
-![Diagrama Relacional](./caminho_da_imagem_ou_link.png)
+![Diagrama Relacional](img/marias-DR.png)
 
 ---
 
